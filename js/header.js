@@ -3,6 +3,8 @@ class SiteHeader extends HTMLElement {
   connectedCallback() {
     const links = [
       ['/#play', 'Play'],
+      ['/82-0-basketball-game', '82-0'],
+      ['/162-0-baseball-game', '162-0'],
       ['/#how-it-works', 'How it works'],
       ['/#strategy', 'Strategy'],
       ['/about.html', 'About'],
