@@ -54,7 +54,7 @@
       ['Patrick Vieira', 'ARS', 2004, 98],
       ['Roy Keane', 'MUN', 1999, 98],
       ['Rodri', 'MCI', 2024, 98],
-      ['N'Golo Kante', 'CHE', 2017, 97],
+      ['N\'Golo Kante', 'CHE', 2017, 97],
       ['Claude Makelele', 'CHE', 2005, 95],
       ['Fernandinho', 'MCI', 2018, 93]
     ],
