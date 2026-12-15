@@ -53,7 +53,7 @@
       ['Patrick Ewing', 'GTWN', 1984, 97],
       ['Hakeem Olajuwon', 'HOU', 1983, 97],
       ['David Robinson', 'NAVY', 1987, 96],
-      ['Shaquille O'Neal', 'LSU', 1992, 97]
+      ['Shaquille O\'Neal', 'LSU', 1992, 97]
     ]
   };
 
@@ -82,7 +82,7 @@
     ['2022-23 FAU Owls', 89],
     ['2012-13 Wichita State Shockers', 91],
     ['2005-06 George Mason Patriots', 89],
-    ['1989-90 UNLV Runnin' Rebels', 95],
+    ['1989-90 UNLV Runnin\' Rebels', 95],
     ['2016-17 Gonzaga Bulldogs', 92],
     ['2019-20 Baylor Bears', 92],
     ['1994-95 Arkansas Razorbacks', 92],
