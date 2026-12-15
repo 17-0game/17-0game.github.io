@@ -167,5 +167,26 @@
 <script src="/js/header.js" defer></script>
 <script src="/js/footer.js" defer></script>
 <script src="/js/game.js" defer></script>
+  <script>
+(() => {
+  if (!('IntersectionObserver' in window)) {
+    document.querySelectorAll('.teams').forEach(el => el.classList.add('in-view'));
+    return;
+  }
+  const io = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in-view');
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+
+  document.querySelectorAll('section:not(.hero):not(#play) .wrap, .teams').forEach(el => {
+    if (!el.classList.contains('teams')) el.classList.add('reveal');
+    io.observe(el);
+  });
+})();
+</script>
 </body>
 </html>
