@@ -726,3 +726,131 @@ site-footer a:hover { color: var(--gold); text-decoration: underline; }
   pointer-events: none;
   z-index: 999;
 }
+/* All Games Dropdown — matches <site-header> & style.css tokens */
+.nav-drop {
+  position: relative;
+}
+
+.drop-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: 0;
+  padding: 4px 0;
+  color: #e4e9f2;
+  font: 600 1.05rem/1.65 Barlow, system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.drop-btn:hover,
+.drop-btn:focus-visible,
+.nav-drop.open .drop-btn {
+  color: var(--gold);
+}
+
+.drop-btn .caret {
+  font-size: 0.78em;
+  line-height: 1;
+  transition: transform 0.22s var(--ease-spring);
+}
+
+.nav-drop.open .drop-btn .caret {
+  transform: rotate(180deg);
+}
+
+.drop-menu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 12px);
+  left: 0;
+  min-width: 270px;
+  background: var(--navy-card);
+  border: 1px solid var(--line-dark);
+  border-top: 3px solid var(--gold);
+  border-radius: 10px;
+  padding: 8px;
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.45);
+  list-style: none;
+  margin: 0;
+  z-index: 30;
+}
+
+.nav-drop.open .drop-menu {
+  display: grid;
+  gap: 4px;
+  animation: cardDeal 0.2s var(--ease-spring);
+}
+
+@media (hover: hover) and (min-width: 721px) {
+  .nav-drop:hover .drop-menu {
+    display: grid;
+    gap: 4px;
+    animation: cardDeal 0.2s var(--ease-spring);
+  }
+}
+
+.drop-menu a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 7px;
+  color: #f1f5f9;
+  font-weight: 600;
+  font-size: 0.96rem;
+  text-decoration: none;
+  transition: background-color 0.18s ease, color 0.18s ease, transform 0.18s var(--ease-spring);
+}
+
+site-header nav .drop-menu a::after {
+  display: none;
+}
+
+.drop-menu a:hover,
+.drop-menu a:focus-visible,
+.drop-menu a[aria-current="page"] {
+  background: rgba(255, 199, 44, 0.14);
+  color: var(--gold);
+}
+
+.drop-menu a:hover {
+  transform: translateX(3px);
+}
+
+.drop-menu small {
+  font: 800 0.72rem/1 var(--display);
+  letter-spacing: 0.05em;
+  padding: 3px 6px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #cbd5e1;
+}
+
+.drop-menu a[aria-current="page"] small,
+.drop-menu a:hover small {
+  background: var(--gold);
+  color: var(--ink);
+}
+
+@media (max-width: 720px) {
+  .drop-btn {
+    width: 100%;
+    justify-content: space-between;
+    padding: 12px 0;
+  }
+
+  .drop-menu {
+    position: static;
+    min-width: 0;
+    margin: 2px 0 8px;
+    box-shadow: none;
+    background: rgba(255, 255, 255, 0.04);
+  }
+
+  .drop-menu a:hover {
+    transform: none;
+  }
+}
