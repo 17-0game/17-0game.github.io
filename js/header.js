@@ -9,11 +9,11 @@ class SiteHeader extends HTMLElement {
 
     const games = [
       { href: '/', label: '17-0 NFL Draft Game', badge: 'NFL' },
-      { href: '/38-0-premier-league.html', label: '38-0 Premier League', badge: 'EPL' },
-      { href: '/32-0-college-basketball.html', label: '32-0 College Basketball', badge: 'NCAA' },
+      { href: '/38-0-premier-league', label: '38-0 Premier League', badge: 'EPL' },
+      { href: '/32-0-college-basketball', label: '32-0 College Basketball', badge: 'NCAA' },
       { href: '/82-0-basketball-game', label: '82-0 Basketball Game', badge: 'NBA' },
       { href: '/162-0-baseball-game', label: '162-0 Baseball Game', badge: 'MLB' },
-      { href: '/8-0-team.html', label: '8-0 World Cup Run', badge: 'FIFA' }
+      { href: '/8-0-team', label: '8-0 World Cup Run', badge: 'FIFA' }
     ];
 
     const gamesHtml = games.map(g =>
@@ -40,7 +40,7 @@ class SiteHeader extends HTMLElement {
             <li><a href="/#play">Play</a></li>
             <li><a href="/#how-it-works">How it works</a></li>
             <li><a href="/#strategy">Strategy</a></li>
-            <li><a href="/about.html">About</a></li>
+            <li><a href="/about">About</a></li>
             <li><a href="/#faq">FAQ</a></li>
           </ul>
         </nav>
